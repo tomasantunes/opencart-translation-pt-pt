@@ -1,0 +1,137 @@
+<?php
+// Heading
+$_['heading_title']              = 'Produtos';
+
+// Text
+$_['text_success']               = 'Sucesso: A Lista de Produtos foi modificada!';
+$_['text_variant']               = 'Tome nota que, como este produto é uma variação, você tem que sobrepor os dados do <a href="%s" target="_blank" class="alert-link">produto pai</a>. Senão os dados vão ser substituídos pelos dados do <a href="%s" target="_blank" class="alert-link">produto pai</a> ao gravar.';
+$_['text_list']                  = 'Lista de Produtos';
+$_['text_add']                   = 'Adicionar Produto';
+$_['text_edit']                  = 'Editar Produto';
+$_['text_variant_add']           = 'Adicionar Variação';
+$_['text_model']                 = 'Modelo';
+$_['text_price']                 = 'Preço';
+$_['text_stock']                 = 'Stock';
+$_['text_specification']         = 'Especificação';
+$_['text_filter']                = 'Filtro';
+$_['text_default']               = 'Pré-definido';
+$_['text_keyword']               = 'Não utilize espaços, substitua os espaços por traço (-) e verifique se o URL SEO é único globalmente.';
+$_['text_option_add']            = 'Adicionar Opção';
+$_['text_option_value']          = 'Valor de Opção';
+$_['text_select']                = 'Select';
+$_['text_radio']                 = 'Radio';
+$_['text_checkbox']              = 'Checkbox';
+$_['text_input']                 = 'Input';
+$_['text_text']                  = 'Text';
+$_['text_textarea']              = 'Textarea';
+$_['text_file']                  = 'File';
+$_['text_date']                  = 'Date';
+$_['text_datetime']              = 'Date &amp; Time';
+$_['text_time']                  = 'Time';
+$_['text_fixed']                 = 'Valor Fixo';
+$_['text_subtract']              = 'Subtrair';
+$_['text_percentage']            = 'Percentagem';
+$_['text_image']                 = 'Imagem';
+$_['text_image_additional']      = 'Imagens Adicionais';
+$_['text_reward']                = 'Pontos de Compra';
+$_['text_points']                = 'Pontos de Fidelidade';
+$_['text_from']                  = 'De';
+$_['text_to']                    = 'Para';
+$_['text_subscription_trial']    = '%s a cada %d %s(s) por %d pagamento(s) e ';
+$_['text_subscription_duration'] = '%s a cada %d %s(s) por %d pagamento(s)';
+$_['text_subscription_cancel']   = '%s a cada %d %s(s) até ao cancelamento';
+$_['text_day']                   = 'dia';
+$_['text_week']                  = 'semana';
+$_['text_semi_month']            = 'meio-mês';
+$_['text_month']                 = 'mês';
+$_['text_year']                  = 'ano';
+$_['text_report']                = 'Relatórios';
+
+// Column
+$_['column_name']                = 'Nome do Produto';
+$_['column_model']               = 'Modelo';
+$_['column_image']               = 'Imagem';
+$_['column_price']               = 'Preço';
+$_['column_quantity']            = 'Quantidade';
+$_['column_status']              = 'Estado';
+$_['column_ip']                  = 'IP';
+$_['column_store']               = 'Loja';
+$_['column_country']             = 'País';
+$_['column_date_added']          = 'Date de Adição';
+$_['column_action']              = 'Ação';
+
+// Entry
+$_['entry_name']                 = 'Nome do Produto';
+$_['entry_description']          = 'Descrição';
+$_['entry_meta_title']           = 'Meta Tag Título';
+$_['entry_meta_keyword']         = 'Meta Tag Palavras-Chave';
+$_['entry_meta_description']     = 'Meta Tag Descrição';
+$_['entry_store']                = 'Lojas';
+$_['entry_keyword']              = 'Palavra-Chave';
+$_['entry_model']                = 'Modelo';
+$_['entry_product_code']         = 'Códigos de Produto';
+$_['entry_location']             = 'Localização';
+$_['entry_shipping']             = 'Requer Envio';
+$_['entry_manufacturer']         = 'Fabricante';
+$_['entry_date_available']       = 'Data de Disponibilidade';
+$_['entry_quantity']             = 'Quantidade';
+$_['entry_minimum']              = 'Quantidade Mínima';
+$_['entry_stock_status']         = 'Estado Esgotado';
+$_['entry_price']                = 'Preço';
+$_['entry_trial_price']          = 'Preço de Trial';
+$_['entry_tax_class']            = 'Escalão de IVA';
+$_['entry_points']               = 'Ponto';
+$_['entry_subtract']             = 'Subtrair Stock';
+$_['entry_weight_class']         = 'Classe de Peso';
+$_['entry_weight']               = 'Peso';
+$_['entry_dimension']            = 'Dimensões (C x L x A)';
+$_['entry_length_class']         = 'Class de Comprimento';
+$_['entry_length']               = 'Comprimento';
+$_['entry_width']                = 'Largura';
+$_['entry_height']               = 'Altura';
+$_['entry_option']               = 'Opção';
+$_['entry_option_value']         = 'Valor de Opção';
+$_['entry_customer_group']       = 'Grupo de Cliente';
+$_['entry_special']              = 'Especial';
+$_['entry_type']                 = 'Tipo';
+$_['entry_date_start']           = 'Data de Início';
+$_['entry_date_end']             = 'Data de Fim';
+$_['entry_priority']             = 'Prioridade';
+$_['entry_attribute']            = 'Atributo';
+$_['entry_attribute_group']      = 'Grupo de Atributos';
+$_['entry_image']                = 'Imagem';
+$_['entry_text']                 = 'Testo';
+$_['entry_required']             = 'Obrigatório';
+$_['entry_status']               = 'Estado';
+$_['entry_sort_order']           = 'Ordem';
+$_['entry_category']             = 'Categorias';
+$_['entry_filter']               = 'Filtros';
+$_['entry_download']             = 'Transferências';
+$_['entry_related']              = 'Produtos Relacionados';
+$_['entry_tag']                  = 'Tags de Produto';
+$_['entry_reward']               = 'Pontos de Fidelidade';
+$_['entry_layout']               = 'Sobrepor Layout';
+$_['entry_subscription']         = 'Plano de Subscrição';
+
+// Help
+$_['help_tag']                   = 'Separado por vírgulas';
+$_['help_minimum']               = 'Forçar uma quantidade mínima';
+$_['help_stock_status']          = 'Estado mostrado quando um produto está esgotado';
+$_['help_manufacturer']          = '(Autocomplete)';
+$_['help_category']              = '(Autocomplete)';
+$_['help_filter']                = '(Autocomplete)';
+$_['help_download']              = '(Autocomplete)';
+$_['help_related']               = '(Autocomplete)';
+$_['help_option']                = '(Autocomplete)';
+$_['help_points']                = 'Número de ponto necessários para comprar este item. Se não quiser que este produto esteja disponível em troca de pontos deixe a 0.';
+
+// Error
+$_['error_warning']              = 'Aviso: Por favor verifique os erros no formulário!';
+$_['error_permission']           = 'Aviso: Você não tem permissão para modificar produtos!';
+$_['error_name']                 = 'O Nome do Produto deve ter entre 1 e 255 caratéres!';
+$_['error_meta_title']           = 'A Meta Tag Título deve ter entre 1 e 255 caratéres!';
+$_['error_model']                = 'O Modelo deve ter entre 1 e 64 caratéres!';
+$_['error_keyword']              = 'O URL SEO URL deve ter entre 1 e 64 caratéres!';
+$_['error_keyword_exists']       = 'O URL SEO tem que ser único';
+$_['error_keyword_character']    = 'A Palavra-Chave só pode conter os seguintes caratéres: a-z, 0-9, - e _!';
+$_['error_required']             = '%s obrigatório!';

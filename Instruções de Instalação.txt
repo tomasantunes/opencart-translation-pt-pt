@@ -1,0 +1,12 @@
+Instruções de Instalação
+
+1. Carregar as pastas admin, catalog e extension para o diretório raiz da sua instalação OpenCart.
+2. Navegar para Admin -> System -> Localisation -> Languages
+3. No canto superior direito, clicar em "Add New" (+)
+4. Preencher os campos:
+    Language Name : Português
+    Code: pt-pt (drop down menu)
+    Locale: pt-PT,pt_PT.UTF-8,pt_PT,pt-pt,português
+    Status : Enabled
+
+Autor: Tomás Antunes

@@ -1,0 +1,137 @@
+<?php
+// Heading
+$_['heading_title']                    = 'Lojas';
+
+// Text
+$_['text_settings']                    = 'Configurações';
+$_['text_success']                     = 'Sucesso: Você modificou as Lojas!';
+$_['text_list']                        = 'Lista de Lojas';
+$_['text_add']                         = 'Adicionar Loja';
+$_['text_edit']                        = 'Editar Loja';
+$_['text_site']                        = 'Detalhes do Site';
+$_['text_meta']                        = 'Meta Tags';
+$_['text_items']                       = 'Itens';
+$_['text_shipping']                    = 'Endereço de Entrega';
+$_['text_payment']                     = 'Endereço de Pagamento';
+$_['text_product']                     = 'Produtos';
+$_['text_legal']                       = 'Legal';
+$_['text_tax']                         = 'Impostos';
+$_['text_account']                     = 'Conta';
+$_['text_checkout']                    = 'Checkout';
+$_['text_stock']                       = 'Stock';
+$_['text_image']                       = 'Tamanhos de Imagem';
+$_['text_region']                      = 'Região / Estado';
+$_['text_language']                    = 'Idioma';
+$_['text_currency']                    = 'Moeda';
+
+// Column
+$_['column_name']                      = 'Nome da Loja';
+$_['column_url']                       = 'URL da Loja';
+$_['column_action']                    = 'Ação';
+
+// Entry
+$_['entry_url']                        = 'URL da Loja';
+$_['entry_meta_title']                 = 'Meta Title';
+$_['entry_meta_description']           = 'Meta Tag Description';
+$_['entry_meta_keyword']               = 'Meta Tag Keywords';
+$_['entry_layout']                     = 'Layout Pré-definido';
+$_['entry_theme']                      = 'Tema';
+$_['entry_name']                       = 'Nome da Loja';
+$_['entry_owner']                      = 'Proprietário da Loja';
+$_['entry_address']                    = 'Endereço';
+$_['entry_geocode']                    = 'Geocódigo';
+$_['entry_email']                      = 'E-Mail';
+$_['entry_telephone']                  = 'Telefone';
+$_['entry_image']                      = 'Imagem';
+$_['entry_open']                       = 'Horário de Funcionamento';
+$_['entry_comment']                    = 'Comentário';
+$_['entry_location']                   = 'Localização da Loja';
+$_['entry_country']                    = 'País';
+$_['entry_zone']                       = 'Região / Estado';
+$_['entry_language']                   = 'Idioma';
+$_['entry_currency']                   = 'Moeda';
+$_['entry_product_description_length'] = 'Limite de Descrição da Lista';
+$_['entry_pagination']                 = 'Itens Padrão Por Página';
+$_['entry_product_count']              = 'Contagem de Produtos por Categoria';
+$_['entry_cookie']                     = 'Política de Cookies';
+$_['entry_gdpr']                       = 'Política GDPR';
+$_['entry_tax']                        = 'Exibir Preços com Imposto';
+$_['entry_tax_default']                = 'Usar Endereço Fiscal da Loja';
+$_['entry_tax_customer']               = 'Usar Endereço Fiscal do Cliente';
+$_['entry_customer_group']             = 'Grupo de Clientes';
+$_['entry_customer_group_display']     = 'Grupos de Clientes';
+$_['entry_customer_price']             = 'Exibir Preços Após Login';
+$_['entry_account']                    = 'Termos da Conta';
+$_['entry_cart_weight']                = 'Exibir Peso na Página do Carrinho';
+$_['entry_checkout_guest']             = 'Checkout como Convidado';
+$_['entry_checkout']                   = 'Termos de Checkout';
+$_['entry_stock_display']              = 'Exibir Stock';
+$_['entry_stock_checkout']             = 'Stock no Checkout';
+$_['entry_logo']                       = 'Logotipo da Loja';
+$_['entry_icon']                       = 'Ícone';
+$_['entry_image_category']             = 'Tamanho da Imagem da Categoria (L x A)';
+$_['entry_image_thumb']                = 'Tamanho da Imagem em Miniatura do Produto (L x A)';
+$_['entry_image_popup']                = 'Tamanho da Imagem Popup do Produto (L x A)';
+$_['entry_image_product']              = 'Tamanho da Imagem da Lista de Produtos (L x A)';
+$_['entry_image_additional']           = 'Tamanho da Imagem Adicional do Produto (L x A)';
+$_['entry_image_related']              = 'Tamanho da Imagem do Produto Relacionado (L x A)';
+$_['entry_image_article']              = 'Tamanho da Imagem do Artigo (L x A)';
+$_['entry_image_topic']                = 'Tamanho da Imagem do Tópico (L x A)';
+$_['entry_image_compare']              = 'Tamanho da Imagem de Comparação (L x A)';
+$_['entry_image_wishlist']             = 'Tamanho da Imagem da Lista de Desejos (L x A)';
+$_['entry_image_cart']                 = 'Tamanho da Imagem do Carrinho (L x A)';
+$_['entry_image_location']             = 'Tamanho da Imagem da Loja (L x A)';
+$_['entry_width']                      = 'Largura';
+$_['entry_height']                     = 'Altura';
+
+// Help
+$_['help_url']                         = 'Incluir o URL completo da sua loja. Certifique-se de adicionar \'/\' no final. Exemplo: http://www.seudominio.com/caminho/<br/><br/>Não use diretórios para criar uma nova loja. Você deve sempre apontar outro domínio ou subdomínio para sua hospedagem.';
+$_['help_icon']                        = 'O ícone deve ser um PNG de 16px x 16px.';
+$_['help_geocode']                     = 'Por favor, insira manualmente o geocódigo da localização da sua loja.';
+$_['help_open']                        = 'Preencha os horários de funcionamento da sua loja.';
+$_['help_comment']                     = 'Este campo é para quaisquer notas especiais que você gostaria de informar ao cliente, por exemplo, a loja não aceita cheques.';
+$_['help_location']                    = 'As diferentes localizações da loja que você deseja exibir no formulário de contato.';
+$_['help_currency']                    = 'Altere a moeda padrão. Limpe o cache do seu navegador para ver a alteração e redefina seu cookie existente.';
+$_['help_pagination']                  = 'Determina quantos itens do catálogo são exibidos por página (produtos, categorias, etc)';
+$_['help_product_description_length']  = 'Na visualização de lista, limite de caracteres da descrição curta (categorias, especiais etc)';
+$_['help_cookie']                      = 'Exibir política de cookies como parte da Lei da UE.';
+$_['help_gdpr']                        = 'Ativar recursos GDPR, como clientes podendo solicitar exclusão de conta.';
+$_['help_tax_default']                 = 'Use o endereço da loja para calcular impostos se o cliente não estiver logado. Você pode escolher usar o endereço da loja para o endereço de envio ou cobrança do cliente.';
+$_['help_tax_customer']                = 'Use o endereço padrão do cliente quando ele fizer login para calcular impostos. Você pode escolher usar o endereço padrão para o endereço de envio ou cobrança do cliente.';
+$_['help_customer_group']              = 'Grupo padrão de clientes.';
+$_['help_customer_group_display']      = 'Exibir grupos de clientes que novos clientes podem selecionar para usar, como atacado e negócios ao se inscrever.';
+$_['help_customer_price']              = 'Mostrar preços apenas quando um cliente estiver logado.';
+$_['help_account']                     = 'Força as pessoas a concordarem com os termos antes que uma conta possa ser criada.';
+$_['help_checkout_guest']              = 'Permitir que os clientes façam checkout sem criar uma conta. Isso não estará disponível quando um produto para download estiver no carrinho de compras.';
+$_['help_checkout']                    = 'Força as pessoas a concordarem com os termos antes que um cliente possa fazer checkout.';
+$_['help_stock_display']               = 'Exibir quantidade em estoque na página do produto.';
+$_['help_stock_checkout']              = 'Permitir que os clientes ainda façam checkout se os produtos que estão pedindo não estiverem em estoque.';
+$_['help_product_count']               = 'Mostrar o número de produtos dentro das subcategorias no menu de categorias do cabeçalho da loja. Atenção, isso causará um impacto extremo no desempenho para lojas com muitas subcategorias!';
+
+// Error
+$_['error_warning']                    = 'Aviso: Por favor, verifique o formulário cuidadosamente para erros!';
+$_['error_permission']                 = 'Aviso: Você não tem permissão para modificar lojas!';
+$_['error_url']                        = 'URL da loja necessária!';
+$_['error_meta_title']                 = 'O título deve ter entre 3 e 32 caracteres!';
+$_['error_name']                       = 'O nome da loja deve ter entre 3 e 32 caracteres!';
+$_['error_owner']                      = 'O proprietário da loja deve ter entre 3 e 64 caracteres!';
+$_['error_address']                    = 'O endereço da loja deve ter entre 10 e 256 caracteres!';
+$_['error_email']                      = 'O endereço de e-mail não parece ser válido!';
+$_['error_product_description_length'] = 'O comprimento da descrição do produto é obrigatório!';
+$_['error_pagination']                 = 'Paginação obrigatória!';
+$_['error_customer_group_display']     = 'Você deve incluir o grupo padrão de clientes se for usar este recurso!';
+$_['error_default']                    = 'Aviso: Você não pode excluir sua loja padrão!';
+$_['error_order']                      = 'Aviso: Esta loja não pode ser excluída, pois está atualmente atribuída a %s pedidos!';
+$_['error_subscription']               = 'Aviso: Esta loja não pode ser excluída, pois está atualmente atribuída a %s assinaturas!';
+$_['error_image_thumb']                = 'Dimensões do tamanho da miniatura da imagem do produto são obrigatórias!';
+$_['error_image_popup']                = 'Dimensões do tamanho da imagem pop-up do produto são obrigatórias!';
+$_['error_image_product']              = 'Dimensões do tamanho da lista de produtos são obrigatórias!';
+$_['error_image_category']             = 'Dimensões do tamanho da lista de categorias são obrigatórias!';
+$_['error_image_additional']           = 'Dimensões do tamanho da imagem adicional do produto são obrigatórias!';
+$_['error_image_related']              = 'Dimensões do tamanho da imagem do produto relacionado são obrigatórias!';
+$_['error_image_article']              = 'Dimensões do tamanho da imagem do artigo são obrigatórias!';
+$_['error_image_topic']                = 'Dimensões do tamanho da imagem do tópico são obrigatórias!';
+$_['error_image_compare']              = 'Dimensões do tamanho da imagem de comparação são obrigatórias!';
+$_['error_image_wishlist']             = 'Dimensões do tamanho da imagem da lista de desejos são obrigatórias!';
+$_['error_image_cart']                 = 'Dimensões do tamanho da imagem do carrinho são obrigatórias!';
+$_['error_image_location']             = 'Dimensões do tamanho da imagem da loja são obrigatórias!';

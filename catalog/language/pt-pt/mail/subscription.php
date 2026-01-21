@@ -1,0 +1,33 @@
+<?php
+// Text
+$_['text_subject']               = '%s - Subscrição %s';
+$_['text_greeting']              = 'Obrigado pelo seu interesse no produto %s. O seu pedido de subscrição foi recebido e será processado assim que o pagamento for confirmado.';
+$_['text_link']                  = 'Para ver a sua subscrição, clique no link abaixo:';
+$_['text_promotion']             = 'Sucesso: Uma funcionalidade promocional foi adicionada com sucesso a esta subscrição!';
+$_['text_subscription_duration'] = '%s a cada %d %s(s) por %d pagamento(s)';
+$_['text_subscription_cancel']   = '%s a cada %d %s(s) até ser cancelado';
+$_['text_subscription_detail']   = 'Detalhes da Subscrição';
+$_['text_instruction']           = 'Instruções';
+$_['text_orders_id']             = 'ID da Encomenda:';
+$_['text_date_added']            = 'Data de Adição:';
+$_['text_order_status']          = 'Estado da Encomenda:';
+$_['text_payment_method']        = 'Método de Pagamento:';
+$_['text_payment_address']       = 'Morada de Pagamento';
+$_['text_email']                 = 'E-mail:';
+$_['text_telephone']             = 'Telefone:';
+$_['text_ip']                    = 'Endereço IP:';
+$_['text_products']              = 'Produtos';
+$_['text_product']               = 'Produto';
+$_['text_model']                 = 'Modelo';
+$_['text_quantity']              = 'Quantidade';
+$_['text_price']                 = 'Preço';
+$_['text_order_total']           = 'Totais da Encomenda';
+$_['text_total']                 = 'Total';
+$_['text_comment']               = 'Os comentários para a sua subscrição são:';
+$_['text_description']           = 'Descrição';
+$_['text_day']                   = 'dia';
+$_['text_week']                  = 'semana';
+$_['text_semi_month']            = 'quinzena';
+$_['text_month']                 = 'mês';
+$_['text_year']                  = 'ano';
+$_['text_footer']                = 'Por favor, responda a este e-mail se você tiver alguma dúvida.';
